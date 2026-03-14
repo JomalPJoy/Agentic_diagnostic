@@ -1,0 +1,9 @@
+{
+  "case_id": "abc-123",
+  "patient_context": {
+    "age": 64,
+    "sex": "M",
+    "chief_complaint": "acute dyspnea"
+  },
+  "images": []
+}
